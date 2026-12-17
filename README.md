@@ -38,8 +38,8 @@ flowchart TD
 Requires Python 3 and a desktop environment with Tkinter support for the scanner. Both programs use the Python standard library; no pip dependencies are required. On systems without Tkinter, install the appropriate OS package (for example, `python3-tk` on Debian/Ubuntu).
 
 ```bash
-git clone https://github.com/salehbedda/C-Language-Scanner---A-Lexical-Analyzer.git
-cd C-Language-Scanner---A-Lexical-Analyzer
+git clone https://github.com/salehbedda/c-language-scanner-parser.git
+cd c-language-scanner-parser
 ```
 
 ### 1. Lexical analyzer
